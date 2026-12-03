@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#09090d">
+  <title>Nilda Alves | Catálogo digital</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="header">
+    <a class="brand" href="#inicio"><span class="monogram">NA</span><span>Nilda Alves<small>REVENDEDORA INDEPENDENTE</small></span></a>
+    <button id="open-cart" class="outline"><svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true"><path d="M4 8h16l1 13H3L4 8Z"/><path d="M8 9V6a4 4 0 0 1 8 0v3"/></svg><span class="bag-label">Sacola</span> <span id="count">0</span></button>
+  </header>
+  <main id="inicio">
+    <section class="intro"><p class="eyebrow">A ARTE DO AUTOCUIDADO</p><h1>Encontre sua <em>essência.</em></h1><p>Explore a coleção. Escolha seu favorito. Peça diretamente pelo WhatsApp.</p></section>
+    <nav id="categories" aria-label="Coleções"></nav>
+    <section class="stage" id="stage" aria-label="Vitrine interativa">
+      <div class="stage-top"><span id="collection"></span><span id="position"></span></div>
+      <div class="showcase" id="showcase"></div>
+      <div class="details">
+        <div><p class="eyebrow" id="brand"></p><h2 id="name"></h2><p id="description"></p></div>
+        <div class="purchase"><div class="price" id="price"></div><label for="payment">Forma de pagamento</label><select id="payment"></select><div class="actions"><button id="add" class="outline">+ Sacola</button><button id="order" class="gold">Quero este produto ↗</button></div></div>
+      </div>
+      <p class="hint"><span class="desktop-hint">Explore os produtos com o mouse ou clique para selecionar.</span><span class="touch-hint">Toque em um produto ou deslize para explorar.</span></p>
+    </section>
+    <section class="all"><p class="eyebrow">ESCOLHA SEM PRESSA</p><h2>Todos os produtos</h2><div id="catalog" class="catalog"></div></section>
+  </main>
+  <footer>Nilda Alves · Revendedora independente<br><small>Catálogo demonstrativo. Disponibilidade e condições sujeitas à confirmação. Marcas pertencem aos respectivos titulares.</small></footer>
+  <dialog id="cart" aria-labelledby="cart-title"><div class="cart-head"><div><p class="eyebrow">SUAS ESCOLHAS</p><h2 id="cart-title">Sua sacola</h2></div><button id="close-cart" class="outline" aria-label="Fechar sacola">×</button></div><div id="cart-items"></div><div class="cart-summary"><p id="cart-total"></p><button id="checkout" class="gold">Enviar pedido pelo WhatsApp ↗</button><small>Disponibilidade confirmada pela revendedora.</small></div></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
